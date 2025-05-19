@@ -1,1 +1,1 @@
-[ТЗ.docx](https://github.com/user-attachments/files/20281255/default.docx)
+[ТЗ.docx](https://github.com/user-attachments/files/20281325/default.docx)
